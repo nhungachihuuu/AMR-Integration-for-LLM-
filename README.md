@@ -1,9 +1,10 @@
-# GraphPromptTuning
-
+# Injecting semantic knowledge: AMR Integration for Multi-Sentence Tasks with LLMs
+Welcome to my master's thesis project. In this project, I examined the utility of AMR for LLMs across multiple downstream tasks, implementing two distinct integration frameworks: instruction fine-tuning with Penman notation and a specialized AMR graph encoder producing soft embeddings.
 ## Environment setup
 ```
-conda create --name gpt python=3.9 -y
-conda activate gpt
+conda create -n amr python=3.10 -y
+
+conda activate amr
 
 pip install torch==2.6.0 --index-url https://download.pytorch.org/whl/cu124
 
@@ -25,7 +26,7 @@ pip install wandb
 ```
 
 ## Preprocess
-Follow steps in this repo : 
+Follow the steps in this repo : https://github.com/nhungachihuuu/gasp
 
 
 ## Training
