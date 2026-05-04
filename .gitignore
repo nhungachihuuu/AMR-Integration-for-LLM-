@@ -1,0 +1,10 @@
+.idea/
+logs/
+logs_inf/
+logs_no_amr/
+output/
+wandb/
+prediction/
+prediction_no_amr/
+archive/
+dataset/
